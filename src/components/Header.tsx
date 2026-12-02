@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { 
   Menu, X, Globe, Check, ShieldCheck, HelpCircle, Phone, Mail, 
-  MapPin, Clock, MessageSquare, ChevronDown, ExternalLink, User, Settings, LogOut 
+  MapPin, Clock, MessageSquare, ChevronDown, ExternalLink, User, Settings, LogOut, Calendar, Heart 
 } from 'lucide-react';
 import { GalsaLogo } from './GalsaLogo';
 
@@ -466,7 +466,29 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
                   </button>
 
                   {userMenuOpen && (
-                    <div className="absolute right-0 mt-2.5 w-52 bg-white rounded-[16px] border border-slate-200/80 shadow-2xl p-1.5 z-50 animate-in fade-in slide-in-from-top-1 duration-150">
+                    <div className="absolute right-0 mt-2.5 w-56 bg-white rounded-[16px] border border-slate-200/80 shadow-2xl p-1.5 z-50 animate-in fade-in slide-in-from-top-1 duration-150">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setUserMenuOpen(false);
+                          if (onNavigate) onNavigate('/cuenta/reservaciones');
+                        }}
+                        className="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-[10px] text-left text-xs sm:text-sm font-heading font-medium text-slate-800 hover:bg-slate-100/80 transition-colors cursor-pointer"
+                      >
+                        <Calendar className="w-4 h-4 text-slate-600 shrink-0" strokeWidth={1.7} />
+                        <span>Mis reservaciones</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setUserMenuOpen(false);
+                          if (onNavigate) onNavigate('/cuenta/favoritos');
+                        }}
+                        className="w-full flex items-center gap-2.5 px-3 py-2.5 rounded-[10px] text-left text-xs sm:text-sm font-heading font-medium text-slate-800 hover:bg-slate-100/80 transition-colors cursor-pointer"
+                      >
+                        <Heart className="w-4 h-4 text-slate-600 shrink-0" strokeWidth={1.7} />
+                        <span>Autos favoritos</span>
+                      </button>
                       <button
                         type="button"
                         onClick={() => {
@@ -478,6 +500,7 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
                         <Settings className="w-4 h-4 text-slate-600 shrink-0" strokeWidth={1.7} />
                         <span>Configuración</span>
                       </button>
+                      <div className="my-1 border-t border-slate-100" />
                       <button
                         type="button"
                         onClick={() => {
@@ -626,6 +649,22 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
           <div className="mt-auto px-5 pt-4 pb-8 grid grid-cols-2 gap-3 bg-white">
             {isLoggedIn ? (
               <>
+                <a
+                  href="/cuenta/reservaciones"
+                  onClick={(e) => handleLinkClick(e, '/cuenta/reservaciones')}
+                  className="flex items-center justify-center gap-2 text-center py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200/70 text-slate-900 font-heading font-semibold text-sm transition-colors"
+                >
+                  <Calendar className="w-4 h-4 text-slate-700" strokeWidth={1.7} />
+                  <span>Reservaciones</span>
+                </a>
+                <a
+                  href="/cuenta/favoritos"
+                  onClick={(e) => handleLinkClick(e, '/cuenta/favoritos')}
+                  className="flex items-center justify-center gap-2 text-center py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200/70 text-slate-900 font-heading font-semibold text-sm transition-colors"
+                >
+                  <Heart className="w-4 h-4 text-slate-700" strokeWidth={1.7} />
+                  <span>Favoritos</span>
+                </a>
                 <a
                   href="/cuenta"
                   onClick={(e) => handleLinkClick(e, '/cuenta')}

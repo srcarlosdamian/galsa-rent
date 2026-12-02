@@ -419,6 +419,13 @@ export const App: React.FC = () => {
         {(currentPath.startsWith('/cuenta') || currentPath === '/completar-perfil' || currentPath === '/cuenta/completar') && (
           <AccountPage 
             onNavigate={navigateTo} 
+            initialTab={
+              currentPath === '/cuenta/reservaciones'
+                ? 'reservas'
+                : currentPath === '/cuenta/favoritos'
+                  ? 'favoritos'
+                  : 'datos'
+            }
             initialOpenCompleteModal={
               currentPath === '/completar-perfil' || 
               currentPath === '/cuenta/completar' || 

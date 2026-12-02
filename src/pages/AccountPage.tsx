@@ -27,6 +27,7 @@ import { CustomDropdown } from '../components/CustomDropdown';
 interface AccountPageProps {
   onNavigate: (path: string) => void;
   initialOpenCompleteModal?: boolean;
+  initialTab?: AccountSection;
 }
 
 type AccountSection = 'datos' | 'reservas' | 'documentos' | 'favoritos' | 'seguridad';
@@ -35,6 +36,7 @@ type EditableFieldKey = 'fullName' | 'email' | 'phone' | 'city' | 'birthDate' | 
 export const AccountPage: React.FC<AccountPageProps> = ({
   onNavigate,
   initialOpenCompleteModal = false,
+  initialTab = 'datos',
 }) => {
   // Datos pre-cargados con ejemplos de GALSA (sincronizados con sessionStorage)
   const [email, setEmail] = useState('contact@carlosdamian.com');
@@ -60,7 +62,11 @@ export const AccountPage: React.FC<AccountPageProps> = ({
   const [profileCompletedBannerDismissed, setProfileCompletedBannerDismissed] = useState(false);
 
   // Sección activa en el menú lateral de Configuración de la cuenta
-  const [activeTab, setActiveTab] = useState<AccountSection>('datos');
+  const [activeTab, setActiveTab] = useState<AccountSection>(initialTab);
+
+  useEffect(() => {
+    setActiveTab(initialTab);
+  }, [initialTab]);
 
   // Estados de carga de documentos solicitados (con ejemplos cargados)
   const [licenseDoc, setLicenseDoc] = useState<DocUploadState>({
