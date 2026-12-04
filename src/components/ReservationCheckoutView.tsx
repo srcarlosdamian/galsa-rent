@@ -469,10 +469,11 @@ export const ReservationCheckoutView: React.FC<ReservationCheckoutViewProps> = (
                 onNavigate(`/vehiculos/${vehicle.slug}`);
               }
             }}
-            className="inline-flex items-center gap-2 text-sm font-heading font-semibold text-slate-600 hover:text-slate-900 transition-colors cursor-pointer"
+            aria-label="Volver al vehículo"
+            title="Volver al vehículo"
+            className="w-9 h-9 rounded-full border border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 text-slate-700 inline-flex items-center justify-center transition-colors cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" />
-            <span>Volver al vehículo</span>
           </button>
         </div>
 
@@ -685,7 +686,7 @@ export const ReservationCheckoutView: React.FC<ReservationCheckoutViewProps> = (
                       )}
                     </div>
 
-                    <div className="pt-2 flex justify-start">
+                    <div className="hidden lg:flex pt-2 justify-start">
                       <button
                         type="button"
                         onClick={() => goToStep('client', true)}
@@ -854,7 +855,7 @@ export const ReservationCheckoutView: React.FC<ReservationCheckoutViewProps> = (
                       <button
                         type="button"
                         onClick={() => goToStep('docs', true)}
-                        className="px-7 py-3 rounded-xl bg-[#3D63FF] hover:bg-blue-700 text-white font-heading font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer"
+                        className="hidden lg:inline-flex px-7 py-3 rounded-xl bg-[#3D63FF] hover:bg-blue-700 text-white font-heading font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer"
                       >
                         Continuar
                       </button>
@@ -963,7 +964,7 @@ export const ReservationCheckoutView: React.FC<ReservationCheckoutViewProps> = (
                       <button
                         type="button"
                         onClick={() => goToStep('extras', true)}
-                        className="px-7 py-3 rounded-xl bg-[#3D63FF] hover:bg-blue-700 text-white font-heading font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer"
+                        className="hidden lg:inline-flex px-7 py-3 rounded-xl bg-[#3D63FF] hover:bg-blue-700 text-white font-heading font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer"
                       >
                         Continuar
                       </button>
@@ -1131,7 +1132,7 @@ export const ReservationCheckoutView: React.FC<ReservationCheckoutViewProps> = (
                       <button
                         type="button"
                         onClick={() => goToStep('contract', true)}
-                        className="px-7 py-3 rounded-xl bg-[#3D63FF] hover:bg-blue-700 text-white font-heading font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer"
+                        className="hidden lg:inline-flex px-7 py-3 rounded-xl bg-[#3D63FF] hover:bg-blue-700 text-white font-heading font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer"
                       >
                         Continuar
                       </button>
@@ -1222,7 +1223,7 @@ export const ReservationCheckoutView: React.FC<ReservationCheckoutViewProps> = (
                         <button
                           type="button"
                           onClick={handleCompleteBooking}
-                          className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-[#3D63FF] hover:bg-blue-700 text-white font-heading font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer"
+                          className="hidden lg:inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-[#3D63FF] hover:bg-blue-700 text-white font-heading font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer"
                         >
                           <span>Continuar al pago y confirmación</span>
                           <ArrowRight className="w-4 h-4" />
@@ -1547,10 +1548,18 @@ export const ReservationCheckoutView: React.FC<ReservationCheckoutViewProps> = (
 
           <button
             type="button"
-            onClick={() => setMobileSummaryOpen((prev) => !prev)}
-            className="px-4 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-800 font-heading font-semibold text-xs active:scale-95 cursor-pointer shrink-0 transition-colors"
+            onClick={() => {
+              const currentIdx = CHECKOUT_STEPS.findIndex((s) => s.id === mobileStep);
+              if (currentIdx >= 0 && currentIdx < CHECKOUT_STEPS.length - 1) {
+                goToStep(CHECKOUT_STEPS[currentIdx + 1].id, true);
+              } else {
+                handleCompleteBooking();
+              }
+            }}
+            className="inline-flex items-center gap-1.5 px-6 py-3 rounded-xl bg-cta hover:bg-cta-600 text-white font-heading font-semibold text-sm active:scale-[0.98] cursor-pointer shrink-0 transition-all"
           >
-            {mobileSummaryOpen ? 'Ocultar' : 'Ver resumen'}
+            <span>{mobileStep === 'contract' ? 'Confirmar' : 'Continuar'}</span>
+            <ArrowRight className="w-4 h-4" />
           </button>
         </div>
       </div>
