@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { 
   Menu, X, Globe, Check, ShieldCheck, HelpCircle, Phone, Mail, 
-  MapPin, Clock, MessageSquare, ChevronDown, ExternalLink, User, Settings, LogOut, Calendar, Heart 
+  MapPin, Clock, MessageSquare, ChevronDown, ExternalLink, User, Settings, LogOut, Calendar, Heart, Bell 
 } from 'lucide-react';
 import { GalsaLogo } from './GalsaLogo';
 
@@ -49,6 +49,75 @@ const UsaFlag = () => (
   </svg>
 );
 
+type NotificationCategory = 'Reservas' | 'Mensajes' | 'Sistema';
+
+interface WebNotification {
+  id: string;
+  category: NotificationCategory;
+  title: string;
+  description: string;
+  date: string;
+  unread: boolean;
+  path?: string;
+}
+
+const INITIAL_NOTIFICATIONS: WebNotification[] = [
+  {
+    id: 'notif-1',
+    category: 'Reservas',
+    title: 'Reserva confirmada',
+    description: 'Tu reserva de Nissan Sentra 2026 quedó confirmada. Coordina el punto de entrega.',
+    date: '22 sep',
+    unread: true,
+    path: '/cuenta/reservaciones',
+  },
+  {
+    id: 'notif-2',
+    category: 'Reservas',
+    title: 'Recibimos tu reserva',
+    description: 'Tu solicitud de Nissan Sentra 2026 para el 23 de septiembre a las 10:00 ya llegó al anfitrión.',
+    date: '22 sep',
+    unread: true,
+    path: '/cuenta/reservaciones',
+  },
+  {
+    id: 'notif-3',
+    category: 'Mensajes',
+    title: 'Nuevo mensaje del anfitrión',
+    description: 'Roberto Guzmán respondió sobre la entrega en Sucursal Plaza 450.',
+    date: '18 ago',
+    unread: true,
+    path: '/cuenta/reservaciones',
+  },
+  {
+    id: 'notif-4',
+    category: 'Reservas',
+    title: 'Reserva en curso',
+    description: 'Tu renta comenzó. Recuerda devolver el vehículo el 24/08 a las 18:00 · GAL-2025.',
+    date: '16 ago',
+    unread: true,
+    path: '/cuenta/reservaciones',
+  },
+  {
+    id: 'notif-5',
+    category: 'Reservas',
+    title: 'Reserva finalizada',
+    description: 'Tu renta terminó. Déjanos tu reseña para ayudar a otros viajeros · GAL-2025.',
+    date: '16 ago',
+    unread: false,
+    path: '/cuenta/reservaciones',
+  },
+  {
+    id: 'notif-6',
+    category: 'Sistema',
+    title: 'Licencia de conducir verificada',
+    description: 'Tu expediente digital quedó validado al 100% para rentar sin filas.',
+    date: '15 ago',
+    unread: false,
+    path: '/cuenta',
+  },
+];
+
 interface HeaderProps {
   currentPath?: string;
   onNavigate?: (path: string) => void;
@@ -63,11 +132,15 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [langOpen, setLangOpen] = useState(false);
   const [userMenuOpen, setUserMenuOpen] = useState(false);
+  const [notifOpen, setNotifOpen] = useState(false);
+  const [notifTab, setNotifTab] = useState<'Todas' | NotificationCategory>('Todas');
+  const [notifications, setNotifications] = useState<WebNotification[]>(INITIAL_NOTIFICATIONS);
   const [selectedLang, setSelectedLang] = useState<'es' | 'en'>('es');
   const [helpDrawerOpen, setHelpDrawerOpen] = useState(false);
   const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
   const langDropdownRef = useRef<HTMLDivElement>(null);
   const userMenuRef = useRef<HTMLDivElement>(null);
+  const notifMenuRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
@@ -82,12 +155,16 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
       if (e.key === 'Escape') {
         setHelpDrawerOpen(false);
         setUserMenuOpen(false);
+        setNotifOpen(false);
         setMobileMenuOpen(false);
       }
     };
     const handleClickOutsideUser = (e: MouseEvent) => {
       if (userMenuRef.current && !userMenuRef.current.contains(e.target as Node)) {
         setUserMenuOpen(false);
+      }
+      if (notifMenuRef.current && !notifMenuRef.current.contains(e.target as Node)) {
+        setNotifOpen(false);
       }
     };
     document.addEventListener('mousedown', handleClickOutsideUser);
@@ -442,10 +519,142 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
               </div>
             </nav>
 
-            {/* Account & Register Actions (or Minimalist Avatar Menu when logged in) */}
-            <div className="flex items-center space-x-3 shrink-0">
+            {/* Account & Register Actions (or Notifications + Minimalist Avatar Menu when logged in) */}
+            <div className="flex items-center space-x-2.5 shrink-0">
               {isLoggedIn ? (
-                <div className="relative" ref={userMenuRef}>
+                <>
+                  {/* Icono de Notificaciones */}
+                  <div className="relative" ref={notifMenuRef}>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setNotifOpen((prev) => !prev);
+                        setUserMenuOpen(false);
+                      }}
+                      aria-expanded={notifOpen}
+                      aria-label="Notificaciones"
+                      className={`relative w-10 h-10 rounded-full border bg-transparent flex items-center justify-center transition-colors cursor-pointer ${
+                        notifOpen
+                          ? 'border-slate-400 bg-slate-50/70 text-slate-900'
+                          : 'border-slate-200 hover:border-slate-300 hover:bg-slate-50/60 text-slate-700'
+                      }`}
+                    >
+                      <Bell className="w-4 h-4 shrink-0" strokeWidth={1.7} />
+                      {notifications.some((n) => n.unread) && (
+                        <span className="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-cta text-white text-[10px] font-heading font-bold flex items-center justify-center leading-none">
+                          {notifications.filter((n) => n.unread).length}
+                        </span>
+                      )}
+                    </button>
+
+                    {notifOpen && (
+                      <div className="absolute right-0 mt-2.5 w-[350px] sm:w-[380px] bg-white rounded-[20px] border border-slate-200/80 shadow-2xl overflow-hidden z-50 animate-in fade-in slide-in-from-top-1 duration-150 text-left">
+                        <div className="px-4 pt-4 pb-3 flex items-center justify-between gap-2">
+                          <div>
+                            <h3 className="text-sm font-heading font-bold text-slate-900">
+                              Notificaciones
+                            </h3>
+                            <p className="text-[11px] font-sans text-slate-500">
+                              {notifications.filter((n) => n.unread).length} sin leer
+                            </p>
+                          </div>
+                          {notifications.some((n) => n.unread) && (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setNotifications((prev) => prev.map((n) => ({ ...n, unread: false })))
+                              }
+                              className="text-[11px] font-heading font-semibold text-cta hover:text-cta-700 transition-colors cursor-pointer"
+                            >
+                              Marcar todas como leídas
+                            </button>
+                          )}
+                        </div>
+
+                        {/* Tabs: Todas, Reservas, Mensajes, Sistema */}
+                        <div className="px-4 flex items-center gap-4 border-b border-slate-100 text-xs font-heading">
+                          {(['Todas', 'Reservas', 'Mensajes', 'Sistema'] as const).map((tab) => {
+                            const active = notifTab === tab;
+                            return (
+                              <button
+                                key={tab}
+                                type="button"
+                                onClick={() => setNotifTab(tab)}
+                                className={`pb-2.5 border-b-2 transition-colors cursor-pointer ${
+                                  active
+                                    ? 'border-cta text-cta font-semibold'
+                                    : 'border-transparent text-slate-500 hover:text-slate-800 font-medium'
+                                }`}
+                              >
+                                {tab}
+                              </button>
+                            );
+                          })}
+                        </div>
+
+                        {/* Lista limpia de notificaciones */}
+                        <div className="max-h-[340px] overflow-y-auto divide-y divide-slate-100">
+                          {notifications
+                            .filter((n) => notifTab === 'Todas' || n.category === notifTab)
+                            .map((notif) => (
+                              <button
+                                key={notif.id}
+                                type="button"
+                                onClick={() => {
+                                  setNotifications((prev) =>
+                                    prev.map((item) =>
+                                      item.id === notif.id ? { ...item, unread: false } : item
+                                    )
+                                  );
+                                  setNotifOpen(false);
+                                  if (notif.path && onNavigate) {
+                                    onNavigate(notif.path);
+                                  }
+                                }}
+                                className="w-full px-4 py-3 flex items-start gap-3 text-left hover:bg-slate-50/80 transition-colors cursor-pointer"
+                              >
+                                <span
+                                  className={`w-8 h-8 rounded-xl flex items-center justify-center shrink-0 mt-0.5 ${
+                                    notif.unread
+                                      ? 'bg-cta-50 text-cta'
+                                      : 'bg-slate-100 text-slate-500'
+                                  }`}
+                                >
+                                  {notif.category === 'Mensajes' ? (
+                                    <MessageSquare className="w-4 h-4" strokeWidth={1.7} />
+                                  ) : notif.category === 'Sistema' ? (
+                                    <ShieldCheck className="w-4 h-4" strokeWidth={1.7} />
+                                  ) : (
+                                    <Calendar className="w-4 h-4" strokeWidth={1.7} />
+                                  )}
+                                </span>
+                                <div className="flex-1 min-w-0">
+                                  <div className="flex items-center justify-between gap-2">
+                                    <p className="text-xs font-heading font-semibold text-slate-900 truncate">
+                                      {notif.title}
+                                    </p>
+                                    <div className="flex items-center gap-1.5 shrink-0">
+                                      <span className="text-[10px] font-sans text-slate-400">
+                                        {notif.date}
+                                      </span>
+                                      {notif.unread && (
+                                        <span className="w-1.5 h-1.5 rounded-full bg-cta" />
+                                      )}
+                                    </div>
+                                  </div>
+                                  <p className="text-[11px] font-sans text-slate-500 mt-0.5 line-clamp-2 leading-relaxed">
+                                    {notif.description}
+                                  </p>
+                                </div>
+                              </button>
+                            ))}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+
+                  {/* Menú de cuenta */}
+                  <div className="relative" ref={userMenuRef}>
                   <button
                     type="button"
                     onClick={() => setUserMenuOpen((prev) => !prev)}
@@ -520,7 +729,8 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
                       </button>
                     </div>
                   )}
-                </div>
+                  </div>
+                </>
               ) : (
                 <>
                   <a
