@@ -1,5 +1,4 @@
 import React from 'react';
-import { CheckCircle2 } from 'lucide-react';
 
 interface AccountConfirmedPageProps {
   onNavigate: (path: string) => void;
@@ -9,9 +8,13 @@ export const AccountConfirmedPage: React.FC<AccountConfirmedPageProps> = ({ onNa
   return (
     <div className="min-h-[78vh] flex items-center justify-center py-12 px-4 sm:px-6 bg-white">
       <div className="w-full max-w-[440px] text-center animate-in fade-in zoom-in-95 duration-200">
-        {/* Ícono de confirmación */}
-        <div className="w-14 h-14 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-5">
-          <CheckCircle2 className="w-7 h-7" strokeWidth={1.8} />
+        {/* Ícono ilustrado de confirmación */}
+        <div className="mb-6 flex justify-center">
+          <img
+            src="https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793600345607-2-background-border-shadow-2.webp"
+            alt="Ilustración de cuenta confirmada"
+            className="w-24 h-24 sm:w-28 sm:h-28 object-contain mx-auto"
+          />
         </div>
 
         {/* Título */}
