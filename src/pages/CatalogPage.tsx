@@ -48,6 +48,9 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
     if (searchState?.endDate !== undefined) setEndDate(searchState.endDate);
   }, [searchState?.location, searchState?.startDate, searchState?.endDate]);
 
+  const [guideOpen, setGuideOpen] = useState(false);
+  const [linksOpen, setLinksOpen] = useState(false);
+
   // Manejador de cambio de ubicación
   const handleLocationSelect = (locVal: string) => {
     setSelectedLocation(locVal);
@@ -985,17 +988,36 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
           </div>
         </div>
 
-        {/* Sección 1: Guía de renta de autos (Contenedor propio) */}
-        <section className="mt-10 bg-gray-50 rounded-[24px] p-6 sm:p-10 border-0">
-          <h2 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 tracking-tight mb-4">
-            Guía de renta de autos: consejos, requisitos y categorías
-          </h2>
-          
-          <p className="text-sm font-sans text-slate-600 leading-relaxed mb-6">
-            Rentar un auto con GALSA Rent es rápido, transparente y 100% digital. Ya sea que viajes por negocios, disfrutes de unas vacaciones familiares o asistas a un evento especial, en nuestro catálogo encontrarás el vehículo ideal con contrato digital, seguro de cobertura amplia y asistencia vial continua.
-          </p>
+        {/* Sección 1: Guía de renta de autos (Colapsable con chevron) */}
+        <section className="mt-10 bg-gray-50 rounded-[24px] p-5 sm:p-6 border-0">
+          <button
+            type="button"
+            onClick={() => setGuideOpen((prev) => !prev)}
+            aria-expanded={guideOpen}
+            className="w-full flex items-center justify-between gap-4 text-left cursor-pointer"
+          >
+            <div>
+              <h2 className="text-lg sm:text-xl font-heading font-bold text-slate-900 tracking-tight">
+                Guía de renta de autos: consejos, requisitos y categorías
+              </h2>
+              <p className="text-xs sm:text-sm font-sans text-slate-500 mt-0.5">
+                Sedanes, SUVs, 4x4, requisitos claros y entrega oficial con seguro incluido.
+              </p>
+            </div>
+            <span className="w-8 h-8 rounded-full bg-white border border-slate-200 flex items-center justify-center shrink-0 text-slate-600">
+              <ChevronDown
+                className={`w-4 h-4 transition-transform duration-200 ${guideOpen ? 'rotate-180' : ''}`}
+              />
+            </span>
+          </button>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {guideOpen && (
+            <div className="mt-5 pt-5 border-t border-slate-200/70 space-y-5">
+              <p className="text-sm font-sans text-slate-600 leading-relaxed">
+                Rentar un auto con GALSA Rent es rápido, transparente y 100% digital. Ya sea que viajes por negocios, disfrutes de unas vacaciones familiares o asistas a un evento especial, en nuestro catálogo encontrarás el vehículo ideal con contrato digital, seguro de cobertura amplia y asistencia vial continua.
+              </p>
+
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white rounded-2xl p-6 border-0 shadow-none">
               <div className="w-12 h-12 rounded-xl overflow-hidden mb-4 bg-slate-50">
                 <img
@@ -1046,21 +1068,36 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
                 Recoge tu vehículo inspeccionado, limpio y con tanque listo. Todas nuestras rentas incluyen seguro de cobertura y asistencia vial continua 24/7 en autopistas y carreteras de México.
               </p>
             </div>
-          </div>
+              </div>
+            </div>
+          )}
         </section>
 
-        {/* Sección 2: Enlaces útiles de navegación (Sin fondo gris, estilo FAQ minimalista) */}
-        <section className="mt-10 p-0 border-0 bg-transparent">
-          <div className="mb-6 sm:mb-8 text-left">
-            <h3 className="text-xl sm:text-2xl font-heading font-bold text-slate-900 tracking-tight">
-              Enlaces útiles de navegación
-            </h3>
-            <p className="text-sm font-sans text-slate-600 leading-relaxed mt-1">
-              Accede rápidamente a información clave sobre el proceso de renta, garantías y servicios.
-            </p>
-          </div>
+        {/* Sección 2: Enlaces útiles de navegación (Colapsable con chevron) */}
+        <section className="mt-4 rounded-[24px] border border-slate-200 bg-white p-5 sm:p-6">
+          <button
+            type="button"
+            onClick={() => setLinksOpen((prev) => !prev)}
+            aria-expanded={linksOpen}
+            className="w-full flex items-center justify-between gap-4 text-left cursor-pointer"
+          >
+            <div>
+              <h3 className="text-lg sm:text-xl font-heading font-bold text-slate-900 tracking-tight">
+                Enlaces útiles de navegación
+              </h3>
+              <p className="text-xs sm:text-sm font-sans text-slate-500 mt-0.5">
+                Accede rápidamente a información clave sobre el proceso de renta, garantías y blog.
+              </p>
+            </div>
+            <span className="w-8 h-8 rounded-full border border-slate-200 flex items-center justify-center shrink-0 text-slate-600">
+              <ChevronDown
+                className={`w-4 h-4 transition-transform duration-200 ${linksOpen ? 'rotate-180' : ''}`}
+              />
+            </span>
+          </button>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
+          {linksOpen && (
+            <div className="mt-5 pt-5 border-t border-slate-100 grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
             {[
               {
                 title: 'Inicio y reservaciones',
@@ -1149,7 +1186,8 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
                 </div>
               </a>
             ))}
-          </div>
+            </div>
+          )}
         </section>
 
       </div>
