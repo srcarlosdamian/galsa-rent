@@ -598,9 +598,9 @@ export const AccountPage: React.FC<AccountPageProps> = ({
                   })}
                 </div>
 
-                {/* Contenedor informativo inferior con iconos en color oficial CTA de GALSA */}
-                <div className="rounded-2xl border border-edge bg-surface p-5 sm:p-6 divide-y divide-edge">
-                  <div className="pb-5 flex items-start gap-3.5">
+                {/* Contenedor informativo inferior sin borde y con fondo gris 50 */}
+                <div className="rounded-2xl bg-slate-50 p-5 sm:p-6 space-y-5">
+                  <div className="flex items-start gap-3.5">
                     <div className="w-9 h-9 rounded-xl bg-cta-50 text-cta flex items-center justify-center shrink-0 mt-0.5">
                       <ShieldCheck className="w-5 h-5" />
                     </div>
@@ -614,7 +614,7 @@ export const AccountPage: React.FC<AccountPageProps> = ({
                     </div>
                   </div>
 
-                  <div className="pt-5 flex items-start gap-3.5">
+                  <div className="flex items-start gap-3.5">
                     <div className="w-9 h-9 rounded-xl bg-cta-50 text-cta flex items-center justify-center shrink-0 mt-0.5">
                       <Lock className="w-5 h-5" />
                     </div>
