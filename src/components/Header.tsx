@@ -549,14 +549,16 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
 
                     {notifOpen && (
                       <div className="absolute right-0 mt-2.5 w-[350px] sm:w-[380px] bg-white rounded-[20px] border border-slate-200/80 shadow-2xl overflow-hidden z-50 animate-in fade-in slide-in-from-top-1 duration-150 text-left">
-                        <div className="px-4 pt-4 pb-3 flex items-center justify-between gap-2">
-                          <div>
-                            <h3 className="text-sm font-heading font-bold text-slate-900">
+                        <div className="px-4 pt-4 pb-3 flex items-center justify-between gap-3">
+                          <div className="flex items-center gap-2 min-w-0">
+                            <h3 className="text-[15px] font-heading font-bold text-slate-900 leading-none">
                               Notificaciones
                             </h3>
-                            <p className="text-[11px] font-sans text-slate-500">
-                              {notifications.filter((n) => n.unread).length} sin leer
-                            </p>
+                            {notifications.some((n) => n.unread) && (
+                              <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[11px] font-heading font-semibold leading-none whitespace-nowrap">
+                                {notifications.filter((n) => n.unread).length} sin leer
+                              </span>
+                            )}
                           </div>
                           {notifications.some((n) => n.unread) && (
                             <button
@@ -564,9 +566,9 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
                               onClick={() =>
                                 setNotifications((prev) => prev.map((n) => ({ ...n, unread: false })))
                               }
-                              className="text-[11px] font-heading font-semibold text-cta hover:text-cta-700 transition-colors cursor-pointer"
+                              className="text-xs font-heading font-semibold text-cta hover:text-cta-700 transition-colors cursor-pointer whitespace-nowrap shrink-0"
                             >
-                              Marcar todas como leídas
+                              Marcar leídas
                             </button>
                           )}
                         </div>
