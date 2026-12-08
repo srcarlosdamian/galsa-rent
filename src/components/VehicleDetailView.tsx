@@ -222,8 +222,8 @@ export const VehicleDetailView: React.FC<VehicleDetailViewProps> = ({
         {/* ========================================================
             BARRA DE BREADCRUMBS Y ACCIONES
            ======================================================== */}
-        <div className="pb-3 flex items-center justify-between gap-4">
-          <nav aria-label="Breadcrumb" className="text-xs font-heading font-medium text-slate-500 flex items-center gap-1.5 flex-wrap">
+        <div className="pb-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 sm:gap-4">
+          <nav aria-label="Breadcrumb" className="text-xs font-heading font-medium text-slate-500 flex items-center gap-1.5 flex-nowrap min-w-0 w-full sm:w-auto overflow-hidden">
             <a
               href="/catalogo"
               onClick={(e) => {
@@ -232,17 +232,17 @@ export const VehicleDetailView: React.FC<VehicleDetailViewProps> = ({
                   onNavigate('/catalogo');
                 }
               }}
-              className="text-slate-700 hover:text-black font-semibold transition-colors"
+              className="text-slate-700 hover:text-black font-semibold transition-colors whitespace-nowrap shrink-0"
             >
               Volver al catálogo
             </a>
-            <span className="text-slate-300">/</span>
-            <span className="text-slate-500">{vehicle.category}</span>
-            <span className="text-slate-300">/</span>
-            <span className="text-slate-900 font-semibold truncate max-w-[200px]">{vehicle.make} {vehicle.model}</span>
+            <span className="text-slate-300 shrink-0">/</span>
+            <span className="text-slate-500 truncate min-w-0 shrink">{vehicle.category}</span>
+            <span className="text-slate-300 shrink-0">/</span>
+            <span className="text-slate-900 font-semibold truncate min-w-0 sm:max-w-[200px]">{vehicle.make} {vehicle.model}</span>
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 self-start sm:self-auto shrink-0">
             <button
               type="button"
               onClick={handleShare}
