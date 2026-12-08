@@ -533,10 +533,10 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
                       }}
                       aria-expanded={notifOpen}
                       aria-label="Notificaciones"
-                      className={`relative w-10 h-10 rounded-full border bg-transparent flex items-center justify-center transition-colors cursor-pointer ${
+                      className={`relative w-10 h-10 rounded-full flex items-center justify-center transition-colors cursor-pointer ${
                         notifOpen
-                          ? 'border-slate-400 bg-slate-50/70 text-slate-900'
-                          : 'border-slate-200 hover:border-slate-300 hover:bg-slate-50/60 text-slate-700'
+                          ? 'bg-slate-100 text-slate-900'
+                          : 'bg-transparent hover:bg-slate-100/70 text-slate-700'
                       }`}
                     >
                       <Bell className="w-4 h-4 shrink-0" strokeWidth={1.7} />
