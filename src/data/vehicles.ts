@@ -25,21 +25,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/jeep-wrangler-rubicon-2018-durango.jpg',
-        alt: 'Jeep Wrangler Rubicon 2018 en renta frontal',
-        width: 1200,
-        height: 750,
+        alt: 'Jeep Wrangler Rubicon 2018 en renta vista frontal',
+        width: 1024,
+        height: 1024,
       },
       {
-        url: '/galsa-rent/images/vehiculos/jeep-wrangler-rubicon-2018-durango.jpg',
-        alt: 'Jeep Wrangler Rubicon 2018 lateral',
-        width: 1200,
-        height: 750,
+        url: '/galsa-rent/images/vehiculos/jeep-wrangler-rubicon-2018-durango-rear.jpg',
+        alt: 'Jeep Wrangler Rubicon 2018 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
       },
       {
-        url: '/galsa-rent/images/vehiculos/jeep-wrangler-rubicon-2018-durango.jpg',
+        url: '/galsa-rent/images/vehiculos/jeep-wrangler-rubicon-2018-durango-interior.jpg',
         alt: 'Jeep Wrangler Rubicon 2018 interior y cabina',
-        width: 1200,
-        height: 750,
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -103,15 +103,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/jeep-wrangler-2011-durango.jpg',
-        alt: 'Jeep Wrangler 2011 en renta frontal',
-        width: 1200,
-        height: 750,
+        alt: 'Jeep Wrangler 2011 en renta vista frontal',
+        width: 1024,
+        height: 1024,
       },
       {
-        url: '/galsa-rent/images/vehiculos/jeep-wrangler-2011-durango.jpg',
-        alt: 'Jeep Wrangler 2011 vista lateral',
-        width: 1200,
-        height: 750,
+        url: '/galsa-rent/images/vehiculos/jeep-wrangler-2011-durango-rear.jpg',
+        alt: 'Jeep Wrangler 2011 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/jeep-wrangler-2011-durango-interior.jpg',
+        alt: 'Jeep Wrangler 2011 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -175,15 +181,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/nissan-sentra-sense-2026-durango.jpg',
-        alt: 'Nissan Sentra Sense 2026 en renta frente angular',
-        width: 1200,
-        height: 750,
+        alt: 'Nissan Sentra Sense 2026 en renta vista frontal',
+        width: 1024,
+        height: 1024,
       },
       {
-        url: '/galsa-rent/images/vehiculos/nissan-sentra-sense-2026-durango.jpg',
-        alt: 'Nissan Sentra Sense 2026 vista lateral',
-        width: 1200,
-        height: 750,
+        url: '/galsa-rent/images/vehiculos/nissan-sentra-sense-2026-durango-rear.jpg',
+        alt: 'Nissan Sentra Sense 2026 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/nissan-sentra-sense-2026-durango-interior.jpg',
+        alt: 'Nissan Sentra Sense 2026 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -247,15 +259,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/honda-civic-coupe-2019-durango.jpg',
-        alt: 'Honda Civic Coupé 2019 en renta frontal',
-        width: 1200,
-        height: 750,
+        alt: 'Honda Civic Coupé 2019 en renta vista frontal',
+        width: 1024,
+        height: 1024,
       },
       {
-        url: '/galsa-rent/images/vehiculos/honda-civic-coupe-2019-durango.jpg',
-        alt: 'Honda Civic Coupé 2019 lateral',
-        width: 1200,
-        height: 750,
+        url: '/galsa-rent/images/vehiculos/honda-civic-coupe-2019-durango-rear.jpg',
+        alt: 'Honda Civic Coupé 2019 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/honda-civic-coupe-2019-durango-interior.jpg',
+        alt: 'Honda Civic Coupé 2019 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -319,15 +337,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/volkswagen-virtus-trendline-2026-durango.jpg',
-        alt: 'Volkswagen Virtus Trendline 2026 en renta vista exterior',
-        width: 1200,
-        height: 750,
+        alt: 'Volkswagen Virtus Trendline 2026 en renta vista frontal',
+        width: 1024,
+        height: 1024,
       },
       {
-        url: '/galsa-rent/images/vehiculos/volkswagen-virtus-trendline-2026-durango.jpg',
-        alt: 'Volkswagen Virtus Trendline 2026 perfil',
-        width: 1200,
-        height: 750,
+        url: '/galsa-rent/images/vehiculos/volkswagen-virtus-trendline-2026-durango-rear.jpg',
+        alt: 'Volkswagen Virtus Trendline 2026 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/volkswagen-virtus-trendline-2026-durango-interior.jpg',
+        alt: 'Volkswagen Virtus Trendline 2026 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -391,9 +415,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/audi-a4-sline-2024-durango.jpg',
-        alt: 'Audi A4 S-Line 2024 en renta frontal',
-        width: 1200,
-        height: 750,
+        alt: 'Audi A4 S-Line 2024 en renta vista frontal',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/audi-a4-sline-2024-durango-rear.jpg',
+        alt: 'Audi A4 S-Line 2024 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/audi-a4-sline-2024-durango-interior.jpg',
+        alt: 'Audi A4 S-Line 2024 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -455,9 +491,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/audi-q5-quattro-2025-durango.jpg',
-        alt: 'Audi Q5 Quattro 2025 frontal',
-        width: 1200,
-        height: 750,
+        alt: 'Audi Q5 Quattro 2025 en renta vista frontal',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/audi-q5-quattro-2025-durango-rear.jpg',
+        alt: 'Audi Q5 Quattro 2025 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/audi-q5-quattro-2025-durango-interior.jpg',
+        alt: 'Audi Q5 Quattro 2025 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -518,9 +566,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/audi-a3-sedan-2023-durango.jpg',
-        alt: 'Audi A3 Sedán 2023',
-        width: 1200,
-        height: 750,
+        alt: 'Audi A3 Sedán 2023 en renta vista frontal',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/audi-a3-sedan-2023-durango-rear.jpg',
+        alt: 'Audi A3 Sedán 2023 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/audi-a3-sedan-2023-durango-interior.jpg',
+        alt: 'Audi A3 Sedán 2023 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -581,9 +641,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/nissan-march-active-2022-durango.jpg',
-        alt: 'Nissan March',
-        width: 1200,
-        height: 750,
+        alt: 'Nissan March 2022 en renta vista frontal',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/nissan-march-active-2022-durango-rear.jpg',
+        alt: 'Nissan March 2022 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/nissan-march-active-2022-durango-interior.jpg',
+        alt: 'Nissan March 2022 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -642,9 +714,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/chevrolet-aveo-ls-2023-durango.jpg',
-        alt: 'Chevrolet Aveo LS',
-        width: 1200,
-        height: 750,
+        alt: 'Chevrolet Aveo LS 2023 en renta vista frontal',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/chevrolet-aveo-ls-2023-durango-rear.jpg',
+        alt: 'Chevrolet Aveo LS 2023 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/chevrolet-aveo-ls-2023-durango-interior.jpg',
+        alt: 'Chevrolet Aveo LS 2023 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -703,9 +787,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/toyota-rav4-xle-2024-durango.jpg',
-        alt: 'Toyota RAV4',
-        width: 1200,
-        height: 750,
+        alt: 'Toyota RAV4 XLE 2024 en renta vista frontal',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/toyota-rav4-xle-2024-durango-rear.jpg',
+        alt: 'Toyota RAV4 XLE 2024 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/toyota-rav4-xle-2024-durango-interior.jpg',
+        alt: 'Toyota RAV4 XLE 2024 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
@@ -764,9 +860,21 @@ export const VEHICLES: Vehicle[] = [
     images: [
       {
         url: '/galsa-rent/images/vehiculos/ford-mustang-gt-2021-durango.jpg',
-        alt: 'Ford Mustang GT',
-        width: 1200,
-        height: 750,
+        alt: 'Ford Mustang GT 2021 en renta vista frontal',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/ford-mustang-gt-2021-durango-rear.jpg',
+        alt: 'Ford Mustang GT 2021 vista trasera y perfil',
+        width: 1024,
+        height: 1024,
+      },
+      {
+        url: '/galsa-rent/images/vehiculos/ford-mustang-gt-2021-durango-interior.jpg',
+        alt: 'Ford Mustang GT 2021 interior y cabina',
+        width: 1024,
+        height: 1024,
       },
     ],
     description:
