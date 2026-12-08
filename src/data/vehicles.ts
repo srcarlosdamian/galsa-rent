@@ -24,19 +24,19 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 34,
     images: [
       {
-        url: 'https://res.cloudinary.com/dl43kwe5u/image/upload/c_fill,g_auto,ar_16:10,w_1200,f_auto,q_auto/v1791553254/galsa/vehiculos/rrn6ozhmnazoamesafxy.jpg',
+        url: '/galsa-rent/images/vehiculos/jeep-wrangler-rubicon-2018-durango.jpg',
         alt: 'Jeep Wrangler Rubicon 2018 en renta frontal',
         width: 1200,
         height: 750,
       },
       {
-        url: 'https://res.cloudinary.com/dl43kwe5u/image/upload/c_fill,g_auto,ar_16:10,w_1200,f_auto,q_auto/v1791553259/galsa/vehiculos/cxmlzrdsry8ajr58fhuj.jpg',
+        url: '/galsa-rent/images/vehiculos/jeep-wrangler-rubicon-2018-durango.jpg',
         alt: 'Jeep Wrangler Rubicon 2018 lateral',
         width: 1200,
         height: 750,
       },
       {
-        url: 'https://res.cloudinary.com/dl43kwe5u/image/upload/c_fill,g_auto,ar_16:10,w_1200,f_auto,q_auto/v1791553263/galsa/vehiculos/wh5wtx8hzduqupp6ruvt.jpg',
+        url: '/galsa-rent/images/vehiculos/jeep-wrangler-rubicon-2018-durango.jpg',
         alt: 'Jeep Wrangler Rubicon 2018 interior y cabina',
         width: 1200,
         height: 750,
@@ -102,13 +102,13 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 22,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/jeep-wrangler-2011-durango.jpg',
         alt: 'Jeep Wrangler 2011 en renta frontal',
         width: 1200,
         height: 750,
       },
       {
-        url: 'https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/jeep-wrangler-2011-durango.jpg',
         alt: 'Jeep Wrangler 2011 vista lateral',
         width: 1200,
         height: 750,
@@ -174,13 +174,13 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 28,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/nissan-sentra-sense-2026-durango.jpg',
         alt: 'Nissan Sentra Sense 2026 en renta frente angular',
         width: 1200,
         height: 750,
       },
       {
-        url: 'https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/nissan-sentra-sense-2026-durango.jpg',
         alt: 'Nissan Sentra Sense 2026 vista lateral',
         width: 1200,
         height: 750,
@@ -246,13 +246,13 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 19,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/honda-civic-coupe-2019-durango.jpg',
         alt: 'Honda Civic Coupé 2019 en renta frontal',
         width: 1200,
         height: 750,
       },
       {
-        url: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/honda-civic-coupe-2019-durango.jpg',
         alt: 'Honda Civic Coupé 2019 lateral',
         width: 1200,
         height: 750,
@@ -318,13 +318,13 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 31,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/volkswagen-virtus-trendline-2026-durango.jpg',
         alt: 'Volkswagen Virtus Trendline 2026 en renta vista exterior',
         width: 1200,
         height: 750,
       },
       {
-        url: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/volkswagen-virtus-trendline-2026-durango.jpg',
         alt: 'Volkswagen Virtus Trendline 2026 perfil',
         width: 1200,
         height: 750,
@@ -390,7 +390,7 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 26,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1606152421802-db97b9c7a11b?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/audi-a4-sline-2024-durango.jpg',
         alt: 'Audi A4 S-Line 2024 en renta frontal',
         width: 1200,
         height: 750,
@@ -454,7 +454,7 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 38,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1541348263662-e0c8de4259ba?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/audi-q5-quattro-2025-durango.jpg',
         alt: 'Audi Q5 Quattro 2025 frontal',
         width: 1200,
         height: 750,
@@ -517,7 +517,7 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 17,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/audi-a3-sedan-2023-durango.jpg',
         alt: 'Audi A3 Sedán 2023',
         width: 1200,
         height: 750,
@@ -580,7 +580,7 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 23,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/nissan-march-active-2022-durango.jpg',
         alt: 'Nissan March',
         width: 1200,
         height: 750,
@@ -641,7 +641,7 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 21,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/chevrolet-aveo-ls-2023-durango.jpg',
         alt: 'Chevrolet Aveo LS',
         width: 1200,
         height: 750,
@@ -702,7 +702,7 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 45,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/toyota-rav4-xle-2024-durango.jpg',
         alt: 'Toyota RAV4',
         width: 1200,
         height: 750,
@@ -763,7 +763,7 @@ export const VEHICLES: Vehicle[] = [
     reviewCount: 29,
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=1200&h=750&q=80',
+        url: '/galsa-rent/images/vehiculos/ford-mustang-gt-2021-durango.jpg',
         alt: 'Ford Mustang GT',
         width: 1200,
         height: 750,

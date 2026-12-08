@@ -63,8 +63,12 @@ export const VehicleDetailView: React.FC<VehicleDetailViewProps> = ({
     };
   }, [galleryModalOpen, mobileSheetOpen, shareModalOpen]);
 
-  const cardHomeImage = 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793239505248-1-car.webp';
-  const images = [cardHomeImage, cardHomeImage, cardHomeImage];
+  const fallbackImage = 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793239505248-1-car.webp';
+  const vehicleImageUrls = (vehicle.images || []).map((img) => img.url).filter(Boolean);
+  const primaryImage = vehicleImageUrls[0] || fallbackImage;
+  const images = vehicleImageUrls.length >= 3
+    ? vehicleImageUrls
+    : [primaryImage, vehicleImageUrls[1] || primaryImage, vehicleImageUrls[2] || primaryImage];
 
   const mainPhoto = images[0];
   const sidePhoto1 = images[1] || images[0];
