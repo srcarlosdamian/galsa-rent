@@ -228,6 +228,16 @@ export const STATIC_ROUTES_METADATA: Record<string, RouteMetadata> = {
     ogImage: DEFAULT_OG_IMAGE,
     noIndex: true,
   },
+  '/cuenta/confirmada': {
+    title: 'Cuenta Confirmada | GALSA Rent',
+    description: 'Tu correo electrónico ha sido confirmado. Inicia sesión en GALSA Rent para comenzar a reservar.',
+    focusKeyword: 'cuenta confirmada galsa rent',
+    canonical: `${SITE_URL}/cuenta/confirmada`,
+    ogTitle: 'Cuenta Confirmada | GALSA Rent',
+    ogDescription: 'Tu correo electrónico ha sido confirmado. Inicia sesión en GALSA Rent para comenzar a reservar.',
+    ogImage: DEFAULT_OG_IMAGE,
+    noIndex: true,
+  },
   '/seo': {
     title: 'Visor y Auditor SEO | GALSA Rent',
     description: 'Previsualización en tiempo real de Google SERP, frases clave, Open Graph y auditoría SEO de GALSA Rent.',

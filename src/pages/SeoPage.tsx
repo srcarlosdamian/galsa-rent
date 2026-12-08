@@ -81,6 +81,7 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
           '/recuperar-password/enviado',
           '/restablecer-password',
           '/cuenta',
+          '/cuenta/confirmada',
           '/cuenta/completar',
         ].includes(path)
       ) {

@@ -29,6 +29,7 @@ import { BlogPage } from './pages/BlogPage';
 import { LoginPage } from './pages/LoginPage';
 import { RegisterPage } from './pages/RegisterPage';
 import { AccountPage } from './pages/AccountPage';
+import { AccountConfirmedPage } from './pages/AccountConfirmedPage';
 import { ForgotPasswordPage } from './pages/ForgotPasswordPage';
 import { PasswordSentPage } from './pages/PasswordSentPage';
 import { ResetPasswordPage } from './pages/ResetPasswordPage';
@@ -402,6 +403,7 @@ export const App: React.FC = () => {
         {currentPath === '/recuperar-password' && <ForgotPasswordPage onNavigate={navigateTo} />}
         {currentPath === '/recuperar-password/enviado' && <PasswordSentPage onNavigate={navigateTo} />}
         {currentPath === '/restablecer-password' && <ResetPasswordPage onNavigate={navigateTo} />}
+        {currentPath === '/cuenta/confirmada' && <AccountConfirmedPage onNavigate={navigateTo} />}
 
         {/* ROUTE 7.7: VISOR Y AUDITOR SEO */}
         {currentPath === '/seo' && <SeoPage onNavigate={navigateTo} />}

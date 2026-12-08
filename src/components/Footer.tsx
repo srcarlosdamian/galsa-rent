@@ -47,6 +47,7 @@ const QA_ALL_ROUTES: { group: string; items: { label: string; path: string }[] }
     items: [
       { label: 'Iniciar sesión', path: '/login' },
       { label: 'Crear cuenta', path: '/registro' },
+      { label: 'Cuenta confirmada', path: '/cuenta/confirmada' },
       { label: 'Recuperar contraseña', path: '/recuperar-password' },
       { label: 'Correo enviado', path: '/recuperar-password/enviado' },
       { label: 'Restablecer contraseña', path: '/restablecer-password' },
@@ -279,7 +280,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, qaOnly = false }) =>
             </div>
 
             <span>Última actualización: <strong>25 Nov 2026, 00:32 hrs</strong></span>
-            <span className="bg-neutral-800 text-emerald-400 px-2 py-0.5 rounded text-[10px] font-bold">v2.8.87</span>
+            <span className="bg-neutral-800 text-emerald-400 px-2 py-0.5 rounded text-[10px] font-bold">v2.8.88</span>
           </div>
         </div>
       </div>

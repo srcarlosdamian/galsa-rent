@@ -51,7 +51,7 @@ const EMAIL_SCENARIOS: EmailScenario[] = [
       'Elige tu vehículo y fechas en el catálogo con tarifa transparente.',
       'Firma tu contrato digital desde tu celular y recoge las llaves sin filas.',
     ],
-    primaryCta: { label: 'Confirmar correo y completar perfil', path: '/cuenta/completar' },
+    primaryCta: { label: 'Confirmar correo electrónico', path: '/cuenta/confirmada' },
     secondaryCta: { label: 'Explorar catálogo', path: '/catalogo' },
     footnote: 'Si no creaste esta cuenta, puedes ignorar este mensaje de forma segura.',
   },
