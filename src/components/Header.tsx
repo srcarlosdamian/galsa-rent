@@ -539,12 +539,14 @@ export const Header: React.FC<HeaderProps> = ({ currentPath = '/', onNavigate })
                           : 'bg-transparent hover:bg-slate-100/70 text-slate-700'
                       }`}
                     >
-                      <Bell className="w-4 h-4 shrink-0" strokeWidth={1.7} />
-                      {notifications.some((n) => n.unread) && (
-                        <span className="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-cta text-white text-[10px] font-heading font-bold flex items-center justify-center leading-none">
-                          {notifications.filter((n) => n.unread).length}
-                        </span>
-                      )}
+                      <span className="relative inline-flex items-center justify-center">
+                        <Bell className="w-[18px] h-[18px] shrink-0" strokeWidth={1.7} />
+                        {notifications.some((n) => n.unread) && (
+                          <span className="absolute -top-1.5 -right-1.5 min-w-[16px] h-[16px] px-1 rounded-full bg-cta text-white text-[9px] font-heading font-bold flex items-center justify-center leading-none ring-2 ring-white">
+                            {notifications.filter((n) => n.unread).length}
+                          </span>
+                        )}
+                      </span>
                     </button>
 
                     {notifOpen && (
