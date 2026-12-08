@@ -184,8 +184,8 @@ export const HowItWorksPage: React.FC<HowItWorksPageProps> = ({ onNavigate }) =>
             </p>
           </div>
           <a
-            href="/faq"
-            onClick={(e) => handleLink(e, '/faq')}
+            href="/blog/preguntas-frecuentes-renta-autos-galsa"
+            onClick={(e) => handleLink(e, '/blog/preguntas-frecuentes-renta-autos-galsa')}
             className="inline-flex items-center gap-2 font-bold text-xs uppercase tracking-wider text-ink-900 border border-neutral-300 px-5 py-3 rounded-xl hover:border-black transition-all shrink-0"
           >
             <HelpCircle className="w-4 h-4" />

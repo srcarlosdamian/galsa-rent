@@ -18,7 +18,6 @@ const QA_ALL_ROUTES: { group: string; items: { label: string; path: string }[] }
       { label: 'Cómo funciona', path: '/como-funciona' },
       { label: 'Sobre nosotros', path: '/nosotros' },
       { label: 'Confianza y seguridad', path: '/confianza' },
-      { label: 'Preguntas frecuentes', path: '/faq' },
       { label: 'Contacto', path: '/contacto' },
     ],
   },
@@ -280,7 +279,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, qaOnly = false }) =>
             </div>
 
             <span>Última actualización: <strong>25 Nov 2026, 00:32 hrs</strong></span>
-            <span className="bg-neutral-800 text-emerald-400 px-2 py-0.5 rounded text-[10px] font-bold">v2.8.84</span>
+            <span className="bg-neutral-800 text-emerald-400 px-2 py-0.5 rounded text-[10px] font-bold">v2.8.85</span>
           </div>
         </div>
       </div>

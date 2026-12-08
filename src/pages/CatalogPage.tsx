@@ -1090,7 +1090,17 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
               {
                 title: 'Preguntas frecuentes',
                 desc: 'Respuestas sobre depósitos, pólizas, límites de kilometraje y cancelaciones.',
-                href: '/faq',
+                href: '/blog/preguntas-frecuentes-renta-autos-galsa',
+              },
+              {
+                title: 'Requisitos para rentar un auto',
+                desc: 'Licencia vigente, identificación oficial y comprobante sin sorpresas.',
+                href: '/blog/guia-renta-autos-mexico-requisitos',
+              },
+              {
+                title: 'Contrato mercantil digital',
+                desc: 'Cómo te protege el contrato digital en cada reservación con GALSA.',
+                href: '/blog/contrato-mercantil-digital-como-protege-tu-renta',
               },
               {
                 title: 'Sucursales y contacto',
@@ -1098,7 +1108,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
                 href: '/contacto',
               },
               {
-                title: 'Blog de rutas y viajes',
+                title: 'Blog y guías de viaje',
                 desc: 'Itinerarios recomendados, consejos de manejo en carretera y guías turísticas.',
                 href: '/blog',
               },
@@ -1117,6 +1127,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
                 key={item.href}
                 href={item.href}
                 onClick={(e) => {
+                  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
                   if (onNavigate) {
                     e.preventDefault();
                     onNavigate(item.href);
