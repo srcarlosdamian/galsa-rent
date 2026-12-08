@@ -8,13 +8,15 @@ export const AccountConfirmedPage: React.FC<AccountConfirmedPageProps> = ({ onNa
   return (
     <div className="min-h-[78vh] flex items-center justify-center py-12 px-4 sm:px-6 bg-white">
       <div className="w-full max-w-[440px] text-center animate-in fade-in zoom-in-95 duration-200">
-        {/* Ícono ilustrado de confirmación */}
+        {/* Ilustración en contenedor sin borde con fondo azul claro */}
         <div className="mb-6 flex justify-center">
-          <img
-            src="https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793600345607-2-background-border-shadow-2.webp"
-            alt="Ilustración de cuenta confirmada"
-            className="w-24 h-24 sm:w-28 sm:h-28 object-contain mx-auto"
-          />
+          <div className="w-36 h-36 sm:w-44 sm:h-44 rounded-3xl bg-[#EEF4FF] flex items-center justify-center p-5 mx-auto">
+            <img
+              src="/galsa-rent/images/cuenta/cuenta-confirmada.png"
+              alt="Ilustración de cuenta confirmada"
+              className="w-28 h-28 sm:w-32 sm:h-32 object-contain"
+            />
+          </div>
         </div>
 
         {/* Título */}
