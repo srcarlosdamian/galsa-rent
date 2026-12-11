@@ -1251,7 +1251,7 @@ export const ReservationCheckoutView: React.FC<ReservationCheckoutViewProps> = (
               <div className="flex items-center gap-4 pb-4 border-b border-slate-100">
                 <div className="w-16 h-16 rounded-xl bg-slate-100 overflow-hidden shrink-0 flex items-center justify-center">
                   <img
-                    src={vehicle.images?.[0]?.url || 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793239505248-1-car.webp'}
+                    src={vehicle.images?.[0]?.url || '/galsa-rent/images/supabase/nocode-1793239505248-1-car.webp'}
                     alt={`${vehicle.make} ${vehicle.model}`}
                     className="w-full h-full object-cover"
                   />
@@ -1420,7 +1420,7 @@ export const ReservationCheckoutView: React.FC<ReservationCheckoutViewProps> = (
               <div className="flex items-center gap-3 min-w-0">
                 <div className="w-11 h-11 rounded-xl bg-slate-100 overflow-hidden shrink-0">
                   <img
-                    src={vehicle.images?.[0]?.url || 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793239505248-1-car.webp'}
+                    src={vehicle.images?.[0]?.url || '/galsa-rent/images/supabase/nocode-1793239505248-1-car.webp'}
                     alt={`${vehicle.make} ${vehicle.model}`}
                     className="w-full h-full object-cover"
                   />

@@ -11,28 +11,28 @@ export const FourStepProcess: React.FC = () => {
       title: 'Elige tu auto',
       description: 'Explora nuestra flota de sedanes, SUVs y camionetas en México y selecciona tus fechas de viaje.',
       icon: Search,
-      image: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793601314858-3-348387.webp',
+      image: '/galsa-rent/images/supabase/nocode-1793601314858-3-348387.webp',
     },
     {
       number: '02',
       title: 'Sube tus documentos',
       description: 'Carga tu licencia de conducir vigente, INE y comprobante de domicilio directamente desde tu teléfono celular.',
       icon: UploadCloud,
-      image: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793601314439-2-348385.webp',
+      image: '/galsa-rent/images/supabase/nocode-1793601314439-2-348385.webp',
     },
     {
       number: '03',
       title: 'Firma tu contrato digital',
       description: 'Firma electrónicamente el contrato con validez legal mercantil. Sin letras chiquitas ni cláusulas ocultas.',
       icon: FileSignature,
-      image: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793601313796-1-348386.webp',
+      image: '/galsa-rent/images/supabase/nocode-1793601313796-1-348386.webp',
     },
     {
       number: '04',
       title: 'Recibe tu unidad',
       description: 'Acude a tu punto de entrega oficial o terminal, realiza la revisión fotográfica en minutos y ponte al volante.',
       icon: KeyRound,
-      image: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793601312824-0-348388.webp',
+      image: '/galsa-rent/images/supabase/nocode-1793601312824-0-348388.webp',
     },
   ];
 

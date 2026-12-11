@@ -133,17 +133,17 @@ export const HostSection: React.FC<HostSectionProps> = ({ isFullPage = true, onN
 
   const HOW_IT_WORKS_CARDS = [
     {
-      img: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1794388656934-2-gemini_generated_image_s8fcyrs8fcyrs8fc.webp',
+      img: '/galsa-rent/images/supabase/nocode-1794388656934-2-gemini_generated_image_s8fcyrs8fcyrs8fc.webp',
       title: 'Publica tu auto',
       description: 'Registra tu vehículo, define tu disponibilidad y elige tu precio con ayuda de nuestro motor de tarifas.',
     },
     {
-      img: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1794388656485-1-gemini_generated_image_jmm2n3jmm2n3jmm2.webp',
+      img: '/galsa-rent/images/supabase/nocode-1794388656485-1-gemini_generated_image_jmm2n3jmm2n3jmm2.webp',
       title: 'Aprueba reservas',
       description: 'Clientes verificados solicitan tu auto y tú decides a quién le dices que sí.',
     },
     {
-      img: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1794388655725-0-gemini_generated_image_6uloc56uloc56ulo.webp',
+      img: '/galsa-rent/images/supabase/nocode-1794388655725-0-gemini_generated_image_6uloc56uloc56ulo.webp',
       title: 'Cobra tu tarifa',
       description: 'GALSA cobra al cliente la renta más su tarifa de servicio y te deposita tu parte en la cuenta que registres.',
     },
@@ -406,7 +406,7 @@ export const HostSection: React.FC<HostSectionProps> = ({ isFullPage = true, onN
                 </div>
                 <div className="hidden md:col-span-5 md:h-56 md:flex items-end justify-end overflow-hidden">
                   <img
-                    src="https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1794389847378-0-349394.webp"
+                    src="/galsa-rent/images/supabase/nocode-1794389847378-0-349394.webp"
                     alt="Cómo ganar dinero con tu auto en GALSA"
                     className="w-full h-full object-cover object-left-bottom md:object-contain md:object-right-bottom"
                   />

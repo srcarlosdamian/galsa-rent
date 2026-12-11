@@ -9,32 +9,32 @@ export const VirtuoExperienceSection: React.FC = () => {
       title: 'Elige por día, semana o mes',
       description: 'Planes flexibles adaptados a tus fechas de viaje, trabajo o compromisos familiares en México.',
       icon: CalendarRange,
-      imageIcon: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793600346395-4-background-border-shadow.webp',
+      imageIcon: '/galsa-rent/images/supabase/nocode-1793600346395-4-background-border-shadow.webp',
     },
     {
       id: 2,
       title: 'Autos revisados uno por uno',
       description: 'Inspección física, documental y fotográfica rigurosa antes de publicar cada unidad en la plataforma.',
       icon: ClipboardCheck,
-      imageIcon: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793600346030-3-background-border-shadow-1.webp',
+      imageIcon: '/galsa-rent/images/supabase/nocode-1793600346030-3-background-border-shadow-1.webp',
     },
     {
       id: 3,
       title: 'Contrato digital con validez legal',
       description: 'Firma electrónica segura con sellado de tiempo, certeza jurídica mercantil y sin letras chiquitas.',
       icon: FileCheck,
-      imageIcon: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793600345607-2-background-border-shadow-2.webp',
+      imageIcon: '/galsa-rent/images/supabase/nocode-1793600345607-2-background-border-shadow-2.webp',
     },
     {
       id: 4,
       title: 'Ayuda cuando la necesitas',
       description: 'Atención directa vía WhatsApp y en sucursal oficial para asistirte antes, durante y al devolver tu auto en México.',
       icon: ShieldCheck,
-      imageIcon: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793600345205-1-background-border-shadow-3.webp',
+      imageIcon: '/galsa-rent/images/supabase/nocode-1793600345205-1-background-border-shadow-3.webp',
     },
   ];
 
-  const rightMockupImg = 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793600344534-0-rightmockupcolumn.webp';
+  const rightMockupImg = '/galsa-rent/images/supabase/nocode-1793600344534-0-rightmockupcolumn.webp';
 
   return (
     <section className="w-full py-10 md:py-14 bg-white overflow-hidden">

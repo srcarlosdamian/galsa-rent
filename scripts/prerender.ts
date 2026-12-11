@@ -261,7 +261,7 @@ function getCatalogInitialHtml() {
         ${VEHICLES.map((v) => `
           <li style="border:1px solid #e2e8f0;border-radius:12px;padding:16px;">
             <a href="/vehiculos/${v.slug}" style="text-decoration:none;color:inherit;">
-              <img src="${v.images[0]?.url || 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793239505248-1-car.webp'}" alt="${v.make} ${v.model} ${v.year}" width="300" height="200" loading="lazy" style="border-radius:8px;width:100%;object-fit:cover;" />
+              <img src="${v.images[0]?.url || '/galsa-rent/images/supabase/nocode-1793239505248-1-car.webp'}" alt="${v.make} ${v.model} ${v.year}" width="300" height="200" loading="lazy" style="border-radius:8px;width:100%;object-fit:cover;" />
               <h3 style="font-size:18px;margin:8px 0 4px 0;">${v.make} ${v.model} ${v.year}</h3>
               <p style="font-size:13px;color:#64748b;margin:0 0 8px 0;">${v.category} · ${v.transmission} · ${v.seats} plazas · ${v.fuel}</p>
               <p style="font-size:16px;font-weight:bold;color:#0f172a;margin:0;">$${v.pricePerDay.toLocaleString('es-MX')} MXN <span style="font-size:12px;font-weight:normal;color:#64748b;">/ día</span></p>

@@ -1021,7 +1021,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
             <div className="bg-white rounded-2xl p-6 border-0 shadow-none">
               <div className="w-12 h-12 rounded-xl overflow-hidden mb-4 bg-slate-50">
                 <img
-                  src="https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793600346395-4-background-border-shadow.webp"
+                  src="/galsa-rent/images/supabase/nocode-1793600346395-4-background-border-shadow.webp"
                   alt="Sedanes, SUVs y 4x4"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -1038,7 +1038,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
             <div className="bg-white rounded-2xl p-6 border-0 shadow-none">
               <div className="w-12 h-12 rounded-xl overflow-hidden mb-4 bg-slate-50">
                 <img
-                  src="https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793600346030-3-background-border-shadow-1.webp"
+                  src="/galsa-rent/images/supabase/nocode-1793600346030-3-background-border-shadow-1.webp"
                   alt="Requisitos claros y sin sorpresas"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -1055,7 +1055,7 @@ export const CatalogPage: React.FC<CatalogPageProps> = ({
             <div className="bg-white rounded-2xl p-6 border-0 shadow-none">
               <div className="w-12 h-12 rounded-xl overflow-hidden mb-4 bg-slate-50">
                 <img
-                  src="https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793600345607-2-background-border-shadow-2.webp"
+                  src="/galsa-rent/images/supabase/nocode-1793600345607-2-background-border-shadow-2.webp"
                   alt="Entrega oficial y asistencia 24/7"
                   className="w-full h-full object-cover"
                   loading="lazy"

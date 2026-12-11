@@ -37,7 +37,7 @@ export const VehicleCard: React.FC<VehicleCardProps> = ({
   }
 
   // Imagen asignada para tarjetas (thumb de vehículos)
-  const displayImage = vehicle.images?.[0]?.url || 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793239505248-1-car.webp';
+  const displayImage = vehicle.images?.[0]?.url || '/galsa-rent/images/supabase/nocode-1793239505248-1-car.webp';
   const fuelType = vehicle.fuel || 'Gasolina';
 
   // Modo Horizontal para vista Mapa (Imagen a la izquierda, resto a la derecha)

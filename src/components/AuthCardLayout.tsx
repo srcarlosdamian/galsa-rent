@@ -7,7 +7,7 @@ interface AuthCardLayoutProps {
 }
 
 const DEFAULT_AUTH_IMAGE =
-  'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793605709248-0-gemini_generated_image_vkzt4nvkzt4nvkzt.webp';
+  '/galsa-rent/images/supabase/nocode-1793605709248-0-gemini_generated_image_vkzt4nvkzt4nvkzt.webp';
 
 /** Cascarón dividido de 2 columnas para vistas de autenticación (Login, Registro y Recuperar contraseña). */
 export const AuthCardLayout: React.FC<AuthCardLayoutProps> = ({

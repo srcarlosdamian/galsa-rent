@@ -466,7 +466,7 @@ export const App: React.FC = () => {
                     <picture>
                       <source
                         media="(max-width: 639px)"
-                        srcSet="https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793770120055-0-3434.webp"
+                        srcSet="/galsa-rent/images/supabase/nocode-1793770120055-0-3434.webp"
                       />
                       <img
                         src={`${((import.meta as any).env?.BASE_URL || '/').replace(/\/$/, '')}/images/figma-hero.webp`}

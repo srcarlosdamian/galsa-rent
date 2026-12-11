@@ -133,7 +133,7 @@ export const SeoPage: React.FC<SeoPageProps> = ({ onNavigate }) => {
         '[Extracto automático de la publicación (máx. 155 caracteres) con enfoque en renta de autos, guías o destinos en México.]',
       focusKeyword: '[palabra clave de la publicación]',
       canonical: 'https://galsarent.com.mx/blog/[nombre-publicacion]',
-      image: samplePostMeta?.ogImage.url || 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793821950338-0-2232323.webp',
+      image: samplePostMeta?.ogImage.url || '/galsa-rent/images/supabase/nocode-1793821950338-0-2232323.webp',
       imageAlt: '[Título de la publicación]',
       noIndex: false,
       templateNote: samplePostMeta

@@ -5,7 +5,7 @@ interface FinalCtaSectionProps {
 }
 
 export const FinalCtaSection: React.FC<FinalCtaSectionProps> = ({ onNavigate }) => {
-  const dudasImg = 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793605036943-0-gemini_generated_image_udcky4udcky4udck.webp';
+  const dudasImg = '/galsa-rent/images/supabase/nocode-1793605036943-0-gemini_generated_image_udcky4udcky4udck.webp';
 
   const handleCatalog = (e: React.MouseEvent) => {
     if (onNavigate) {

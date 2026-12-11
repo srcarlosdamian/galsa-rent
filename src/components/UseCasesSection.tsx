@@ -22,7 +22,7 @@ export const UseCasesSection: React.FC<UseCasesSectionProps> = ({ onFilterCatego
       title: 'Explora México con total autonomía',
       filter: 'Todos',
       description: 'Descubre destinos coloniales, parajes cinematográficos, playas y rutas emblemáticas de México a tu propio ritmo.',
-      image: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793602007603-1-gemini_generated_image_wosvacwosvacwosv.webp',
+      image: '/galsa-rent/images/supabase/nocode-1793602007603-1-gemini_generated_image_wosvacwosvacwosv.webp',
       alt: 'Explora México con total autonomía',
     },
     {
@@ -30,7 +30,7 @@ export const UseCasesSection: React.FC<UseCasesSectionProps> = ({ onFilterCatego
       title: 'Sedanes ejecutivos con factura inmediata',
       filter: 'Sedán',
       description: 'Sedanes ejecutivos confortables, con aire acondicionado y factura fiscal inmediata para tus reuniones de negocios en México.',
-      image: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793602082204-0-gemini_generated_image_kx2nzjkx2nzjkx2n.webp',
+      image: '/galsa-rent/images/supabase/nocode-1793602082204-0-gemini_generated_image_kx2nzjkx2nzjkx2n.webp',
       alt: 'Sedanes ejecutivos con factura inmediata',
     },
     {
@@ -38,7 +38,7 @@ export const UseCasesSection: React.FC<UseCasesSectionProps> = ({ onFilterCatego
       title: 'Camionetas para sierras y carreteras',
       filter: 'SUV',
       description: 'Camionetas y SUVs equipadas para rutas montañosas, terracería y cabañas ecoturísticas en cualquier rincón del país.',
-      image: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793603187098-0-gemini_generated_image_z997uoz997uoz997.webp',
+      image: '/galsa-rent/images/supabase/nocode-1793603187098-0-gemini_generated_image_z997uoz997uoz997.webp',
       alt: 'Camionetas para sierras y carreteras de México',
     },
     {
@@ -46,7 +46,7 @@ export const UseCasesSection: React.FC<UseCasesSectionProps> = ({ onFilterCatego
       title: 'Autos deportivos de alto rendimiento',
       filter: 'Deportivo',
       description: 'Potencia, aerodinámica y diseño imponente para disfrutar la carretera con una experiencia de manejo inigualable.',
-      image: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793602112331-0-gemini_generated_image_e6ioffe6ioffe6io.webp',
+      image: '/galsa-rent/images/supabase/nocode-1793602112331-0-gemini_generated_image_e6ioffe6ioffe6io.webp',
       alt: 'Autos deportivos en México',
     },
     {
@@ -54,7 +54,7 @@ export const UseCasesSection: React.FC<UseCasesSectionProps> = ({ onFilterCatego
       title: 'Unidades para conductores de apps de movilidad',
       filter: 'Económicos',
       description: 'Unidades verificadas con esquemas semanales flexibles para trabajar en las principales plataformas de movilidad de México.',
-      image: 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793602006658-0-gemini_generated_image_kd1vz2kd1vz2kd1v.webp',
+      image: '/galsa-rent/images/supabase/nocode-1793602006658-0-gemini_generated_image_kd1vz2kd1vz2kd1v.webp',
       alt: 'Unidades para conductores de apps de movilidad en México',
     },
   ];

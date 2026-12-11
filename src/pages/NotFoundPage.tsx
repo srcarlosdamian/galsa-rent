@@ -22,7 +22,7 @@ export const NotFoundPage: React.FC<NotFoundPageProps> = ({ onNavigate }) => {
         {/* Ilustración 3D con bordes redondeados abarcando el ancho máximo del contenedor */}
         <div className="w-full rounded-[16px] sm:rounded-[20px] overflow-hidden mb-6 bg-slate-50">
           <img
-            src="https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793605036943-0-gemini_generated_image_udcky4udcky4udck.webp"
+            src="/galsa-rent/images/supabase/nocode-1793605036943-0-gemini_generated_image_udcky4udcky4udck.webp"
             alt="Página no encontrada - ERROR 404 GALSA Rent"
             className="w-full h-auto object-cover rounded-[16px] sm:rounded-[20px] block"
             loading="eager"

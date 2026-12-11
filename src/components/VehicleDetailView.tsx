@@ -63,7 +63,7 @@ export const VehicleDetailView: React.FC<VehicleDetailViewProps> = ({
     };
   }, [galleryModalOpen, mobileSheetOpen, shareModalOpen]);
 
-  const fallbackImage = 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793239505248-1-car.webp';
+  const fallbackImage = '/galsa-rent/images/supabase/nocode-1793239505248-1-car.webp';
   const vehicleImageUrls = (vehicle.images || []).map((img) => img.url).filter(Boolean);
   const primaryImage = vehicleImageUrls[0] || fallbackImage;
   const images = vehicleImageUrls.length >= 3
@@ -777,7 +777,7 @@ export const VehicleDetailView: React.FC<VehicleDetailViewProps> = ({
               <div className="w-full lg:w-1/2 flex justify-center lg:justify-end">
                 <div className="relative w-full max-w-[500px] aspect-[16/10] rounded-[20px] sm:rounded-[24px] overflow-hidden bg-transparent border-0 shadow-none">
                   <img
-                    src="https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793602180349-0-gemini_generated_image_jh5gb1jh5gb1jh5g-2.webp"
+                    src="/galsa-rent/images/supabase/nocode-1793602180349-0-gemini_generated_image_jh5gb1jh5gb1jh5g-2.webp"
                     alt="Atención y renta de autos en México con GALSA Rent"
                     loading="lazy"
                     className="w-full h-full object-cover object-center"

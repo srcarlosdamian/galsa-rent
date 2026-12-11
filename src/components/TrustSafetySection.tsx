@@ -1,7 +1,7 @@
 import React from 'react';
 
 export const TrustSafetySection: React.FC = () => {
-  const trustImg = 'https://uurhxdxqtlistawucaqs.supabase.co/storage/v1/object/public/services/nocode-1793602180349-0-gemini_generated_image_jh5gb1jh5gb1jh5g-2.webp';
+  const trustImg = '/galsa-rent/images/supabase/nocode-1793602180349-0-gemini_generated_image_jh5gb1jh5gb1jh5g-2.webp';
 
   return (
     <section id="seguridad" className="w-full py-10 md:py-14 bg-white overflow-hidden">
